@@ -73,7 +73,7 @@ if ($Type -eq "guide") {
         Show-Usage
     }
     
-    $validGuideTypes = @("decision", "implementation", "deployment", "operating")
+    $validGuideTypes = @("decision", "implementation", "deployment", "operating", "sizing")
     if ($validGuideTypes -notcontains $GuideType) {
         Write-Host "Invalid guide type: $GuideType"
         Show-Usage
